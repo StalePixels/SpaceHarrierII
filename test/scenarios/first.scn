@@ -1,0 +1,8 @@
+# The first start of a player: only the NEX is on the card. It downloads both disks from the
+# NBN server, at real speed, and gets to the title.
+put $SH2_NEX /sh2/SH2.nex
+autostart CD "/sh2"
+autostart .nexload SH2.nex
+live cdn.nextbestnetwork.com
+snap 14 30 55 90
+seconds 150

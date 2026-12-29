@@ -1,0 +1,12 @@
+# The start-up shows the loading screen.
+put $SH2_NEX /sh2/SH2.nex
+put $SH2_A /sh2/A.DSK
+put $SH2_B /sh2/B.DSK
+autostart CD "/sh2"
+autostart MOVE "A.DSK" TO "Space Harrier 2 - Side A.dsk"
+autostart MOVE "B.DSK" TO "Space Harrier 2 - Side B.dsk"
+autostart .nexload SH2.nex
+no-network
+mame -nothrottle
+layer2 16 boot
+seconds 17
