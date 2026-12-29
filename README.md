@@ -2,6 +2,18 @@
 
 A mod of the Spectrum game Space Harrier II, by Teque and Grandslam, for the ZX Spectrum Next, with 256-colour pictures, hardware sprites and a full frame rate. Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE). It needs a Next with 2 MB of RAM.
 
+<img src="docs/screenshots/dragon.png" width="256" height="192" alt="The dragon of the last round"> <img src="docs/screenshots/city.png" width="256" height="192" alt="Towers and giants in stage 10"> <img src="docs/screenshots/forest.png" width="256" height="192" alt="The trees of stage 1">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Space Harrier II Enhancer](https://spun.nextbestnetwork.com/catalogue/x43kzz). On a Next with SPUN:
+
+```
+.spun get x43kzz
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/x43kzz/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/space_harrier_ii](https://www.stalepixels.com/dev/spooge/space_harrier_ii/).
+
 The game reads its graphics, stages, texts, tunes and voices from the original +3 disk. The first run downloads the two disk images through the Next's WiFi and saves them beside the NEX, as `Space Harrier 2 - Side A.dsk` and `Space Harrier 2 - Side B.dsk`. Later runs need no network. You can also put the files there yourself. The program checks their size and CRC32 at each start, and never writes over a file that is on the card.
 
 ## Controls
